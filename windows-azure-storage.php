@@ -5,7 +5,7 @@
  * Description:       Use the Microsoft Azure Storage service to host your website's media files.
  * Version:           4.5.2
  * Requires at least: 6.8
- * Requires PHP:      8.0
+ * Requires PHP:      8.2
  * Author:            10up, Microsoft Open Technologies
  * Author URI:        https://10up.com/
  * License:           BSD-2-Clause
@@ -70,7 +70,7 @@ define( 'MSFT_AZURE_PLUGIN_VERSION', '4.5.2' );
  * @return string Minimum version required.
  */
 function was_minimum_php_requirement() {
-	return '8.0';
+	return '8.2';
 }
 
 /**

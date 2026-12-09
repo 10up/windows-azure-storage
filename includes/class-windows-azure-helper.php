@@ -428,7 +428,6 @@ class Windows_Azure_Helper {
 
 		$finfo     = finfo_open( FILEINFO_MIME_TYPE );
 		$mime_type = finfo_file( $finfo, $local_path );
-		finfo_close( $finfo );
 
 		$result = $rest_api_client->put_blob( $container_name, $local_path, $remote_path, true, $mime_type );
 		if ( ! $result || is_wp_error( $result ) ) {
