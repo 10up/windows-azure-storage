@@ -3,7 +3,6 @@ Contributors:      msopentech, 10up, morganestes, stevegrunwell, lpawlik, rittes
 Tags:              Microsoft Azure Storage, Media Files, Upload, CDN, blob storage
 Requires at least: 6.8
 Tested up to:      7.0
-Requires PHP:      8.2
 Stable tag:        4.5.2
 License:           BSD-2-Clause
 License URI:       https://spdx.org/licenses/BSD-2-Clause.html
