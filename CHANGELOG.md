@@ -3,8 +3,6 @@
 All notable changes to this project will be documented in this file, per [the Keep a Changelog standard](http://keepachangelog.com/).
 
 ## [Unreleased] - TBD
-### Changed
-- Bump WordPress "tested up to" version 7.2 (via [#284](https://github.com/10up/windows-azure-storage/issues/284)).
 
 ## [4.5.2] - 2025-10-29
 ### Security
