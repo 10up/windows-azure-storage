@@ -216,7 +216,6 @@ function windows_azure_storage_load_textdomain() {
  * @return void
  */
 function windows_azure_plugin_check_prerequisite() {
-	global $wp_version;
 	if ( ! was_site_meets_php_requirements() ) {
 		deactivate_plugins( plugin_basename( __FILE__ ) );
 		wp_die(
@@ -226,11 +225,6 @@ function windows_azure_plugin_check_prerequisite() {
 				esc_html( was_minimum_php_requirement() )
 			)
 		);
-	}
-	$wp_compat = version_compare( $wp_version, '5.7', '>=' );
-	if ( ! $wp_compat ) {
-		deactivate_plugins( plugin_basename( __FILE__ ) );
-		wp_die( esc_html__( 'Microsoft Azure Storage for WordPress requires at least WordPress 5.7', 'windows-azure-storage' ) );
 	}
 }
 
