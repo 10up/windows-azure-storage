@@ -1,7 +1,7 @@
 === Microsoft Azure Storage for WordPress ===
 Contributors:      msopentech, 10up, morganestes, stevegrunwell, lpawlik, ritteshpatel, johnwatkins0, rickalee, eflorea, phyrax, ravichandra, jeffpaul
 Tags:              Microsoft Azure Storage, Media Files, Upload, CDN, blob storage
-Requires at least: 6.8
+Requires at least: 7.0
 Tested up to:      7.2
 Stable tag:        4.5.2
 License:           BSD-2-Clause
